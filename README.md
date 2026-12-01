@@ -323,8 +323,7 @@ function setupHTML(){
     '<li>The top scorer in a scene claims its relic for 2 bonus points. Playing alone, get half the clues right to claim it.</li>'+
     '<li>At the end, a comprehension report shows accuracy by scene and the clues to review.</li>'+
     '<li>One screen, one keyboard: pass it around the room.</li>'+
-  '</ol></section></div>'+
-  '<details><summary>Teacher key: every clue and answer</summary>'+key+'</details>';
+  '</ol></section></div>'}
 }
 
 /* ---------- game flow ---------- */
